@@ -1,0 +1,13 @@
+question,category,resolution
+How do I upload my work?,Task Submission,"Open the task, attach or link your work, check the required fields, and submit."
+My submission needs resubmission. What now?,Task Submission,"Read the feedback, correct the issue, update the submission, and submit again."
+I missed attendance entry.,Attendance,Contact the coordinator and provide the date and relevant details. Follow the official correction process.
+I cannot sign into the dashboard.,Technical Support,"Check your credentials and internet, retry, and contact support if access is still blocked. Never share your password."
+I do not know what project to choose.,Project Guidance,Review the task options and requirements. Choose a project matching your skills and ask your mentor if you need clarification.
+My GitHub repository is not opening.,Technical Support,"Check the repository URL and access permissions. If reviewers need access, ensure the repository is public or permissions are correctly set."
+When will I receive the certificate?,Certificate,Review the program's completion requirements and official announcements; ask the coordinator for a status update.
+I need help understanding task requirements.,Support,Read the task guidelines and break the requirements into smaller steps. Send the specific unclear point to your mentor.
+I have a package installation error.,Technical Support,"Copy the exact error, check your Python version, and try installing dependencies from requirements.txt. Seek help with the error details."
+Can I update my LinkedIn post?,Career Support,You can edit your post if the platform allows it. Make sure it accurately describes your work and does not disclose confidential details.
+How do I submit a project link?,Task Submission,Copy the repository URL from your GitHub project page and paste it into the submission form. Verify it opens correctly.
+The task page is not loading.,Technical Support,"Refresh the page, check the connection, and try again later or another browser. Report persistent problems to support."

@@ -1,0 +1,19 @@
+question,category,answer
+How do I complete onboarding?,Onboarding,"Follow the onboarding instructions provided by the internship coordinator. Complete the required profile information, read the guidelines, and confirm any requested steps."
+How do I submit my task?,Task Submission,"Open the task on your internship dashboard, read the instructions, upload or add the required links, verify that the links work, and submit the task."
+What should I do if my task is rejected?,Task Submission,"Read the rejection reason and task guidelines carefully. Update your work and links, then use the dashboard re-submission option. Ask your mentor if the reason is unclear."
+How can I check attendance?,Attendance,"Use the official attendance process or dashboard provided by your internship program. If attendance is missing, contact the coordinator with the relevant date."
+Who should I contact for help?,Support,Contact your assigned mentor or internship coordinator using the official communication channel.
+How do I communicate with my mentor?,Mentor Communication,"Use the communication channel shared by your internship program. Be polite, include your task name, explain the issue, and share relevant details."
+How can I get my internship certificate?,Certificate,"Check the program's certificate eligibility requirements and completion instructions. If you believe you have completed all requirements, contact the coordinator."
+What if I cannot access a tool or website?,Technical Support,"Check your internet connection, try refreshing or signing in again, and confirm the correct account is being used. If the issue persists, report the tool name and error message to support."
+Where can I find task guidelines?,Task Submission,Open the relevant task card on your internship dashboard and select the Guidelines section. Review the instructions before submitting.
+Can I submit a GitHub repository link?,Task Submission,"If the task asks for a repository, make sure it is public or accessible to reviewers, contains the required files and README, and paste the repository URL in the submission field."
+What should my LinkedIn post include?,Career Support,"A professional post can briefly describe the task, what you built or learned, the technologies used, and a link to your repository. Avoid sharing confidential information."
+How do I ask a clear support question?,Support,"Mention the task title, what you tried, the exact error or rejection message, and what help you need. Do not share passwords or sensitive personal data."
+What is the expected task deadline?,Deadlines,"Check the task card or official program announcements for the deadline. If it is not visible, ask your coordinator rather than assuming a date."
+How can I install Python packages?,Technical Support,Open a terminal in your project folder and run pip install -r requirements.txt if the project includes a requirements file.
+How do I run a Streamlit project?,Technical Support,"Install Streamlit, then run streamlit run app.py from the project directory. Follow the local URL printed in the terminal."
+What if the chatbot cannot answer me?,Chatbot Help,"Try rephrasing with a few specific keywords. If it still cannot help, contact your mentor or internship support team."
+Is the chatbot's answer official?,Chatbot Help,"This demo uses sample information. Confirm deadlines, policies, certificates, attendance, and other official matters with the internship coordinator."
+How can I improve my project?,Project Guidance,"Add a clear README, test your program with sample inputs, keep datasets documented, and include screenshots or a short demo if permitted."
